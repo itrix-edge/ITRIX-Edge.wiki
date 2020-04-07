@@ -12,7 +12,8 @@ Weekly work report:
       * Ambassador 是由 Datawire 開源的一個 API 閘道器，主要在 Kubernetes 容器編排框架中使用
       * Envoy 是一個處理邊緣入口和內部服務之間網路通訊的 L7 代理和通訊匯流排 
       * Ambassador 本質上是一個通過配置邊緣 /API 來管理 Envoy 代理資料面板的控制面板
-Related issue:
+
+K8S Ambassador Test:
   
 
 Reference:
