@@ -14,7 +14,8 @@ Weekly work report:
       * Ambassador 本質上是一個通過配置邊緣 /API 來管理 Envoy 代理資料面板的控制面板
 
 K8S Ambassador Test:
-  
+  * Already running on test cluster 
+![](https://i.imgur.com/PUaFKgh.png)
 
 Reference:
   * [Kong Git Hub](https://github.com/pantsel/konga)
