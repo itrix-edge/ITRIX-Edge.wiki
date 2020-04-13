@@ -28,8 +28,9 @@ kubefed: Used to link all local clusters into one linked group, leave all cluste
 API Gateway (kong and other alternatives): translate user-friendly management commands into k8s/federation related commands.
 
 Service requests flow:
-a. Single cluster
-b. Multiple clusters
+(a) Single cluster
+(b) Multiple clusters
+
 ![](https://i.imgur.com/qR2DIDZ.png)
 
 Reference:
