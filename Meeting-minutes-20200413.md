@@ -22,6 +22,16 @@ K8S Kong Test:
 ![](https://i.imgur.com/x31e7MB.png)
 ![](https://i.imgur.com/H0r8rz4.png)
 
+3. kubefed & API gateway topology
+
+kubefed: Used to link all local clusters into one linked group, leave all clusters operated standalone.
+API Gateway (kong and other alternatives): translate user-friendly management commands into k8s/federation related commands.
+
+Service requests flow:
+a. Single cluster
+b. Multiple clusters
+![](https://i.imgur.com/qR2DIDZ.png)
+
 Reference:
   * [Kong Git Hub](https://github.com/pantsel/konga)
   * [Ambassador Git Hub](https://github.com/datawire/ambassador)
