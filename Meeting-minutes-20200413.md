@@ -1,0 +1,19 @@
+Weekly work report:
+1. API Gateway Requirement
+   * Simplify user operations
+   * Can be easily managed
+   * Low resource usage
+   * Support ARM architecture
+2. Kong vs Ambassador
+   * Kong
+     * 擁有龐大的插件生態，能輕易擴展功能
+     * Admin管理跟User都在同一介面，藉由不同權限進行管理，簡化複雜度
+     * 具備資料庫可以記錄佈署狀態，節點可透過資料庫共享數據進行更新修改
+     * 具有成熟的Admin portal，從而能可視化管理Kong 配置
+     * Data size 80 MB
+   * Ambassador
+     * 快速簡易佈署
+     * 具備Admin portal，可是化管理配置
+     * 無資料庫系統，採用Config-Map來進行狀態紀錄
+     * Data size 230 MB
+
