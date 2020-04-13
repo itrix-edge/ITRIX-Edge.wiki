@@ -17,3 +17,11 @@ Weekly work report:
      * 無資料庫系統，採用Config-Map來進行狀態紀錄
      * Data size 230 MB
 
+K8S Kong Test:
+* Use helm install default image version not support arm, need to change image version
+![](https://i.imgur.com/x31e7MB.png)
+![](https://i.imgur.com/H0r8rz4.png)
+
+Reference:
+  * [Kong Git Hub](https://github.com/pantsel/konga)
+  * [Ambassador Git Hub](https://github.com/datawire/ambassador)
