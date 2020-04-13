@@ -25,6 +25,7 @@ K8S Kong Test:
 3. kubefed & API gateway topology
 
 kubefed: Used to link all local clusters into one linked group, leave all clusters operated standalone.
+
 API Gateway (kong and other alternatives): translate user-friendly management commands into k8s/federation related commands.
 
 Service requests flow:
