@@ -1,7 +1,7 @@
 Weekly work report:
 1. Kubernetes API Gateway Kong Install
    * Install with helm (change config image version)
-      * kong:2.3.0-ubuntu
+      * kong:2.0-ubuntu
       * skilledboy/kong-ingress-controller:0.8.0
    * Install with yaml 
    * kong component
