@@ -15,6 +15,7 @@ Weekly work report:
       * dial tcp 127.0.0.1:8444: connect: connection refused
 ![](https://i.imgur.com/nonfdh3.png)
 
+
 Related Issues:
-[Kong Admin port does not work](https://github.com/Kong/kong-dist-kubernetes/issues/46)
-[main.go:144 making HTTP reqeust: Get https://localhost:8444/: dial tcp 127.0.0.1:8444: connect: connection refused](https://github.com/Kong/kubernetes-ingress-controller/issues/568)
+  * [Kong Admin port does not work](https://github.com/Kong/kong-dist-kubernetes/issues/46)
+  * [main.go:144 making HTTP reqeust: Get https://localhost:8444/: dial tcp 127.0.0.1:8444: connect: connection refused](https://github.com/Kong/kubernetes-ingress-controller/issues/568)
