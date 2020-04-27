@@ -1,7 +1,7 @@
 Weekly work report:
 1. Kubernetes API Gateway Kong Install
    * Kong image version
-      * kong:2.0.2-ubuntu (The official arm version of the image.)
+      * kong:2.0.1-ubuntu (The official arm version of the image.)
       * kong-ingress-controller:0.8.0 
    * kong component
       * ingress-kong (kong and kong-ingress-controller)
@@ -14,7 +14,7 @@ Weekly work report:
    * ingress-kong CrashLoopBackOff
       * dial tcp 127.0.0.1:8444: connect: connection refused
    * The reason is because the kong and kong-ingress-controller versions cannot match.
-   * kong:2.0.2-ubuntu and kong-ingress-controller:0.8.0 can run on arm architecture.
+   * kong:2.0.1-ubuntu and kong-ingress-controller:0.8.0 can run on arm architecture.
 
 
 Related Issues:
