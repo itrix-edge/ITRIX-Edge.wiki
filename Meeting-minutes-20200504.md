@@ -2,6 +2,13 @@ Weekly work report:
 1. Kong api testing
    * Verification function ---> OK
    ![](https://i.imgur.com/CQL1eke.png)
+   * Create application test ---> OK 
+       * Create [webshell-all-in-one.yaml](https://github.com/introclass/kubernetes-yamls/blob/master/all-in-one/webshell-all-in-one.yaml)
+       ![](https://i.imgur.com/PN4ZOiN.png)
+       * Get All Service
+       ![](https://i.imgur.com/74mMvpv.png)
+       * API Test
+       ![](https://i.imgur.com/zq9rb9B.png) 
 2. Kong GUI
    * Konga
       * Multi-user management
