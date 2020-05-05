@@ -24,3 +24,6 @@ Data File:
   * [kong-ingress-controller](https://hub.docker.com/r/davidkan1993/itri-kong-ingress/tags)
   * [kong:2.0.1-ubuntu](https://hub.docker.com/_/kong?tab=tags)
   * [kong yaml](https://bit.ly/kong-ingress-dbless)
+
+Reference:
+  * [Kong學習筆記](https://www.lijiaocn.com/%E9%A1%B9%E7%9B%AE/2018/09/30/integrate-kubernetes-with-kong.html) 
