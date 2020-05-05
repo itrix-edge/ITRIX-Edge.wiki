@@ -7,7 +7,7 @@ Weekly work report:
        ![](https://i.imgur.com/PN4ZOiN.png)
        * Get All Service
        ![](https://i.imgur.com/74mMvpv.png)
-       * API Test
+       * Access webshell via kong-proxy service
        ![](https://i.imgur.com/zq9rb9B.png) 
 2. Kong GUI
    * Konga
