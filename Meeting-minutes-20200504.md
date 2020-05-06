@@ -22,7 +22,7 @@ Weekly work report:
 3. Project Change:
   * Add CNI tool install step in the project [pre-setup](https://github.com/itrix-edge/pre-setup).
 4. Design Change:
-  * Confirm appliance internet connectivy: 
+  * Confirm appliance internet connectivity: MetalLB L2/BGP IP request -> k8s network-operator -> (telnet or API or TR069) -> Vigor 2133 Router (No GBP).
 
 Data File:
   * [kong-ingress-controller](https://hub.docker.com/r/davidkan1993/itri-kong-ingress/tags)
