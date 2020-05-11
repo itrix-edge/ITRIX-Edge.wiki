@@ -7,13 +7,12 @@ Weekly work report:
      * (a) Single cluster
      * (b) Multiple clusters
   ![](https://i.imgur.com/qR2DIDZ.png)
-3. Kubernetes dashboard on arm
 
 Next Weekly work:   
 * kubeflow research
 
 Data File:
-  * [kong deploy and test report]
+  * [kong deploy and test report](https://github.com/itrix-edge/ITRIX-Edge/blob/master/docs/Kong_install_on_arm.md)
 
 Relate Issues:
   * [Support for ARM64 or ARM architectures.? For example, rpi ? #457](https://github.com/pantsel/konga/issues/457) 
