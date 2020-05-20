@@ -16,8 +16,7 @@ The Kubernetes cluster must meet the following minimum requirements:
 
 2. Kubeflow on kubernetes
   * ksonnet install kubeflow
-  * kubeflow official yaml deployed install
-
+  * kfctl install kubeflow
 Relate Issues:
 [Kubeflow on arm64](https://github.com/kubeflow/kubeflow/issues/2337)
 
