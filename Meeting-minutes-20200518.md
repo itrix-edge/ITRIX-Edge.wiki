@@ -19,5 +19,6 @@ The Kubernetes cluster must meet the following minimum requirements:
   * kfctl install kubeflow
 
 Relate Issues:
+
 [Kubeflow on arm64](https://github.com/kubeflow/kubeflow/issues/2337)
 
