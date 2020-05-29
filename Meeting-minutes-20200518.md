@@ -55,4 +55,5 @@ If you don’t have one:
 Relate Issues:
 
 [Kubeflow on arm64](https://github.com/kubeflow/kubeflow/issues/2337)
+[kubeflow](https://www.kubeflow.org/docs/started/k8s/overview/#minimum-system-requirements)
 
