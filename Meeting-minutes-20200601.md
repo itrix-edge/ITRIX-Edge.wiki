@@ -14,7 +14,7 @@ The Kubernetes cluster must meet the following minimum requirements:
   * Older versions of Kubernetes may not be compatible with the latest Kubeflow versions. The following matrix provides information about compatibility between Kubeflow and Kubernetes versions.
 ![](https://i.imgur.com/rhYUKgU.png)
 
-2. Change Kubernetes from R10(Wistron) machine room to CDC(R530) machine room
+2. Change lab Kubernetes cluster from R10(Wistron) machine room to CDC(R530) machine room
 * Wistron machine cpu version too old to run kubeflow cpu training container
 * Use R530 * 2 to create testing kubernetes cluster
   * OS Ubuntu 16.04
