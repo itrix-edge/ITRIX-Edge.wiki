@@ -5,7 +5,7 @@ Kubeflow
 * Install on central cloud
 The Kubernetes cluster must meet the following minimum requirements:
 * Your cluster must include at least one worker node with a minimum of:
-  * 4 CPU
+  * 4 CPU (core)
   * 50 GB storage
   * 12 GB memory
 * The recommended Kubernetes version is 1.14. Kubeflow has been validated and tested on Kubernetes 1.14.
