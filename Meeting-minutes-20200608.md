@@ -21,6 +21,7 @@ Kubeflow
     ![](https://i.imgur.com/8G7ZJZj.png)
   * Kubeflow Central Dashboard
     ![](https://i.imgur.com/RJzjuzT.png)
+    ![](https://i.imgur.com/m5fGYTR.png)
     
 Reference:
 * [kubeflow](https://www.kubeflow.org/docs/started/k8s/overview/#minimum-system-requirements)
