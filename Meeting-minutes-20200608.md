@@ -10,9 +10,11 @@ Kubeflow
 
 * Kubeflow install status 
   * Kubeflow pod ---> OK
-  * Kubeflow dynamic storageclass ---> ok
-  * kubeflow pv & pvc ---> ok
-![](https://i.imgur.com/F0cntgO.png)
+    ![](https://i.imgur.com/F0cntgO.png)
+  * Kubeflow dynamic storageclass ---> OK
+    ![](https://i.imgur.com/B3ybdDQ.png)
+  * kubeflow pv & pvc ---> OK
+
 
 Reference:
 * [kubeflow](https://www.kubeflow.org/docs/started/k8s/overview/#minimum-system-requirements)
