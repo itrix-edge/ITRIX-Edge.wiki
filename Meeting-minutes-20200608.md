@@ -22,6 +22,9 @@ Kubeflow
   * Kubeflow Central Dashboard
     ![](https://i.imgur.com/RJzjuzT.png)
     ![](https://i.imgur.com/m5fGYTR.png)
-    
+ 
+* Kubeflow Installation Guide
+  * [kubeflow install](https://github.com/itrix-edge/ITRIX-Edge/blob/master/docs/KubeFlow_Install.md)
+
 Reference:
 * [kubeflow](https://www.kubeflow.org/docs/started/k8s/overview/#minimum-system-requirements)
