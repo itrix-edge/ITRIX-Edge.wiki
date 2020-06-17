@@ -10,5 +10,12 @@ A pipeline with the following tasks:
   * ROC: This task uses the output of the prediction task to perform ROC analysis.
 ![](https://i.imgur.com/r9oHXLD.png)
 
+![](https://i.imgur.com/LUXjceo.png)
+![](https://i.imgur.com/kozzhp6.png)
+![](https://i.imgur.com/1zygLI7.png)
+![](https://i.imgur.com/XLE5pNl.png)
+![](https://i.imgur.com/3cSLmma.png)
+![](https://i.imgur.com/v3pAz5l.png)
+
 Reference:
 * [kubeflow](https://www.kubeflow.org/docs/started/k8s/overview/#minimum-system-requirements)
