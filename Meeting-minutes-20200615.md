@@ -57,7 +57,7 @@ Events:
   Normal  SuccessfulCreate  14m   job-controller  Created pod: pi-5rwd7
 ```
 
-## Kubeflow pipline
+## Kubeflow pipeline
 A pipeline with the following tasks:
   * Preprocess: This task prepares the training data.
   * Train: This task uses the preprocessed training data to train the model.
@@ -66,29 +66,41 @@ A pipeline with the following tasks:
   * ROC: This task uses the output of the prediction task to perform ROC analysis.
 ![](https://i.imgur.com/r9oHXLD.png)
 
-* Pipline flow
+* Pipeline flow
 
 ![](https://i.imgur.com/LUXjceo.png)
 
-* Pipline flow yaml
+* Pipeline flow yaml
 
 ![](https://i.imgur.com/kozzhp6.png)
 
-* Run pipline
+* Run pipeline
 
 ![](https://i.imgur.com/1zygLI7.png)
 
-* Run pipline status
+* Run pipeline status
 
 ![](https://i.imgur.com/XLE5pNl.png)
 
-* Run pipline result
+* Run pipeline result
 
 ![](https://i.imgur.com/3cSLmma.png)
 
-* Upload pipline
+* Upload pipeline
 
 ![](https://i.imgur.com/v3pAz5l.png)
+
+## HW / SW Status
+
+### Hardware
+Retrieve additional HW parts for TX2 modules. Those HW parts can integrate one TX2 appliance into a single box.
+We'll create one box for our demo case.
+
+### Software
+
+#### Demo case scenario
+TBD
+
 
 ## Reference:
 * [kubeflow](https://www.kubeflow.org/docs/started/k8s/overview/#minimum-system-requirements)
