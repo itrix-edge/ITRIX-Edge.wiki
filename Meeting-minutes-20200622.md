@@ -9,8 +9,8 @@
   * Confusion matrix: This task uses the output of the prediction task to build a confusion matrix.
   * ROC: This task uses the output of the prediction task to perform ROC analysis.
 ![](https://i.imgur.com/r9oHXLD.png)
-* Pipeline flow
-![](https://i.imgur.com/LUXjceo.png)
+* Pipeline UI
+![](https://i.imgur.com/p1ycIhW.png)
 
 ### Create a Python function to wrap your component
 Define a Python function to describe the interactions with the Docker container image that contains your pipeline component. For example, the following Python function describes a component that trains an XGBoost model:
