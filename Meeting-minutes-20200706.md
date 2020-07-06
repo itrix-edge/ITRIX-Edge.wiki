@@ -223,4 +223,5 @@ def taxi_cab_classification(
 ![](https://i.imgur.com/8KAyBTr.png)
 
 ## Reference:
-* [kubeflow](https://www.kubeflow.org/docs/started/k8s/overview/)
+* [Kubeflow](https://www.kubeflow.org/docs/started/k8s/overview/)
+* [Nvidia EGX](https://github.com/NVIDIA/egx-platform)
