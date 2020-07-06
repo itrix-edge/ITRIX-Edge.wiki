@@ -9,8 +9,8 @@
 EXPERIMENT_NAME = 'TFX16'
 OUTPUT_DIR = './output' 
 PROJECT_NAME = 'TFX16'
-TRAIN_DATA = '/home/zoux/data/taxi-cab-classification/train.csv'
-EVAL_DATA = '/home/zoux/data/taxi-cab-classification/eval.csv'
+TRAIN_DATA = '/nfs/data/taxi-cab-classification/train.csv'
+EVAL_DATA = '/nfs/data/taxi-cab-classification/eval.csv'
 HIDDEN_LAYER_SIZE = '1500'
 STEPS = 3000
 DATAFLOW_TFDV_IMAGE = '10.172.21.100:5000/ml-pipeline-dataflow-tfdv:v1'
