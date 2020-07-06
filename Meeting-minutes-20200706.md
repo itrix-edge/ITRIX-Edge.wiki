@@ -224,7 +224,7 @@ def taxi_cab_classification(
 
 ### 7/10 Release RC1
 * __Pre-setup__: L4T based platform support tools, install ITRI customized kernel, NVMe, CNI tools, and configuration.
-* __kubespray__: Customized version for L4T platform, install kubernetes cluster.
+* __kubespray__: Customized version for L4T platform, install kubernetes cluster. Changes: Add ARM64 (aarch64) support.
 * __edge-agent-client__: Edge agent, control local kubernetes for application deployment.
 
 > Documentation pending after the first release.
