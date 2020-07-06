@@ -208,7 +208,7 @@ def taxi_cab_classification(
 * Kubernetes
 * NVIDIA GPU Operator
 
-![](https://i.imgur.com/Z3QRBX9.png)
+![](https://i.imgur.com/OhhL5Pi.png)
 
 ### Install Nvidia EGX on Jetson Xavier
 * 目前只有手動安裝步驟手冊，如使用自動安裝腳本會無法正常安裝
