@@ -222,6 +222,13 @@ def taxi_cab_classification(
     * 安裝Helm套件管理程式
 ![](https://i.imgur.com/8KAyBTr.png)
 
+### 7/10 Release RC1
+* __Pre-setup__: L4T based platform support tools, install ITRI customized kernel, NVMe, CNI tools, and configuration.
+* __kubespray__: Customized version for L4T platform, install kubernetes cluster.
+* __edge-agent-client__: Edge agent, control local kubernetes for application deployment.
+
+> Documentation pending after the first release.
+
 ## Reference:
 * [Kubeflow](https://www.kubeflow.org/docs/started/k8s/overview/)
 * [Nvidia EGX](https://github.com/NVIDIA/egx-platform)
