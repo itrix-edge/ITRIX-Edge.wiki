@@ -1,6 +1,6 @@
 # Weekly work report:
 
-# Create your own kubeflow pipline
+## Create your own kubeflow pipline
 ### Create first pipline
 * 定義pipline組件
 * 將定義的組建組合
@@ -197,6 +197,29 @@ def taxi_cab_classification(
         nfs=k8s_client.V1NFSVolumeSource(path='/nfs-pv/tfx-pv',server='10.172.21.100'))).add_volume_mount(
         k8s_client.V1VolumeMount(mount_path='/nfs-pv/tfx-pv',name='tfx-pv'))
 ```
+
+## Nvidia EGX Stack Survey
+### Installation Guide
+* x86 ubuntu server ([Ubuntu Server v1.2](https://github.com/NVIDIA/egx-platform/blob/master/playbooks/Ubuntu_Server_v1.2.md))
+* Arm Jetson Xavier ([Jetson Xavier NX v2.0](https://github.com/NVIDIA/egx-platform/blob/master/install-guides/Jetson_Xavier_NX_v2.0.md))
+
+### Nvidia EGX Software Component
+* Docker 
+* Kubernetes
+* NVIDIA GPU Operator
+![](https://i.imgur.com/Z3QRBX9.png)
+
+### Install Nvidia EGX on Jetson Xavier
+* 目前只有手動安裝步驟手冊，如使用自動安裝腳本會無法正常安裝
+* 如使用自動安裝套件會遇到以下問題:
+    * 因Xavier的Docker需透過Nvidia Jetpack進行安裝，自動安裝腳本僅透過線上搜尋Docker套件，Docker-CE無法正常安裝
+    * 自動安裝腳本使用Calico CNI，但目前Calico CNI尚未完整支援Arm架構，服務無法正常啟動
+    * Nvidia GPU Operator目前不支援Arm架構，無法正常運行
+* 如遵照手動安裝步驟，則依序安裝步驟為
+    * 透過Jetpack初始化Jetson Xavier，並安裝Docker 
+    * 安裝K8S並將Master node加上Label使其可當Worker使用
+    * 安裝Helm套件管理程式
+![](https://i.imgur.com/8KAyBTr.png)
 
 ## Reference:
 * [kubeflow](https://www.kubeflow.org/docs/started/k8s/overview/)
