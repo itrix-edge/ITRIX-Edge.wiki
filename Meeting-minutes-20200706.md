@@ -207,6 +207,7 @@ def taxi_cab_classification(
 * Docker 
 * Kubernetes
 * NVIDIA GPU Operator
+
 ![](https://i.imgur.com/Z3QRBX9.png)
 
 ### Install Nvidia EGX on Jetson Xavier
