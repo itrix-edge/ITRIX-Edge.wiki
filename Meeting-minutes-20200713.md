@@ -47,6 +47,11 @@ def download_and_join(
 if __name__ == '__main__':
     kfp.compiler.Compiler().compile(download_and_join, __file__ + '.yaml')
 ```
+### Compile the kubeflow pipeline python
+```shell=
+$ dsl-compile --py test.py --output test.tar.gz
+```
+### Upload to kubeflow UI
 ![](https://i.imgur.com/slJbjqy.png)
 
 ## Reference:
