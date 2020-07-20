@@ -1,5 +1,16 @@
 # Weekly work report:
 
+## Demo環境建置
+### 硬體建置
+* 放置Edge cluster至lab116
+* 網路VPN設定
+### 軟體建置
+* pre-setup
+* kubespray-kubernetes
+* update kernel
+* k8s-device-plugin 
+* edge-client-agent
+
 ## Kubeflow pipeline與Edge Cluster整合
 ### Kubeflow serving model deployed pipeline
 ```python=
