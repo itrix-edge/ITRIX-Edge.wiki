@@ -8,7 +8,7 @@
 import kfp
 from kfp import dsl
 
-def deployed_model_op(url, options, key, value, deploymentoption):
+def deployed_model_op(url, key):
     return dsl.ContainerOp(
         name='Deployed - Model',
         image='google/cloud-sdk:279.0.0',
@@ -37,12 +37,13 @@ def download_and_join(
     key='',
 ):
 
-    deployed_task = deployed_model_op(url, options, key, value, deploymentoption)
+    deployed_task = deployed_model_op(url, key)
 
     echo_task = echo2_op(deployed_task.output)
 
 if __name__ == '__main__':
     kfp.compiler.Compiler().compile(download_and_join, __file__ + '.yaml')
+
 ```
 ### Serving yaml example
 #### Serving Service
