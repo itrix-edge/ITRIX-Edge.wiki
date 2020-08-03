@@ -1,5 +1,7 @@
 # Weekly work report:
 
+
+
 # Microsoft Azure for Edge Survey
 Azure IoT:
   * Azure IoT Central: 以最低限度的雲端專業知識 (SaaS 解決方案) 部署適用於 IoT 的受控軟體即服務。
@@ -24,6 +26,12 @@ The IoT Central homepage page is the place where you can learn more about the la
 Configure actions for your device in Azure IoT Central:
 
 ![](https://i.imgur.com/B47IWML.png)
+
+# Lacks of (current) Edge Computing
+* Non-standard installation:
+* Totally different application deployment flow for Edge and Cloud
+* Difficult implementation for high availability  support
+* Higher application maintenance costs
 
 
 ## Reference:
