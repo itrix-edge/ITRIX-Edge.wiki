@@ -131,9 +131,12 @@ Configure a deployment manifest
 ```
 ![](https://i.imgur.com/msFGwas.png)
 
-# Next Testing Work Task:
 ## Try Set Azure IoT Edge Modules
 ![](https://i.imgur.com/mIcRuR2.png)
+![](https://i.imgur.com/bxFYvG4.png)
+![](https://i.imgur.com/ustnH8y.png)
+![](https://i.imgur.com/wHV67st.png)
+![](https://i.imgur.com/8sOAhbq.png)
 
 ## Reference:
 [Azure IoT Edge](https://docs.microsoft.com/en-us/azure/iot-edge/how-to-deploy-modules-vscode)
