@@ -27,6 +27,18 @@ kubectl get pods -n helloworld
 # View the logs from the simlulated temperature sensor module
 kubectl logs -n helloworld replace-with-temp-sensor-pod-name simulatedtemperaturesensor
 ```
+![](https://i.imgur.com/WVMDRmq.png)
+![](https://i.imgur.com/nPZ2gGo.png)
+
+## Deploy TFServing using Azure IoT Edge on Kubernetes
+* Set TFServing Json on Azure Iot Edge
+![](https://i.imgur.com/LGKG3Tz.png)
+* Module status
+![](https://i.imgur.com/mPF9TOp.png)
+* K8s cluster status
+![](https://i.imgur.com/sHH3Gmf.png)
+*K8s pod status
+![](https://i.imgur.com/5nMP0gd.png)
 
 # Reference:
 [iotedge-k8s-doc](https://microsoft.github.io/iotedge-k8s-doc/examples/helloworld.html)
