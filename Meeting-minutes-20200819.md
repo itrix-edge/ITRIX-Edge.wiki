@@ -1,16 +1,16 @@
 # Weekly work report:
 ## Deploy Azure IoT Edge on Kubernetes
 ### Setup steps
-    * 1. Register an IoT Edge device and deploy the simulated temperature sensor module. Be sure to note the device's connection string.
-    * 2. Create a Kubernetes namespace to install the edge deployment into.
-      ```shell=
-      kubectl create ns helloworld
-      ```
-    * 3. Install IoT Edge Custom Resource Definition (CRD).
+* 1. Register an IoT Edge device and deploy the simulated temperature sensor module. Be sure to note the device's connection string.
+* 2. Create a Kubernetes namespace to install the edge deployment into.
+```shell=
+kubectl create ns helloworld
+```
+* 3. Install IoT Edge Custom Resource Definition (CRD).
 ```shell=
 helm install --repo https://edgek8s.blob.core.windows.net/staging edge-crd edge-kubernetes-crd  
 ```
-   * 4. Deploy the edge workload into the previously created K8s namespace.
+* 4. Deploy the edge workload into the previously created K8s namespace.
 ```shell=
 # Store the device connection string in a variable (enclose in single quotes)
 export connStr='replace-with-device-connection-string-from-step-1'
@@ -20,7 +20,7 @@ helm install --repo https://edgek8s.blob.core.windows.net/staging edge1 edge-kub
   --namespace helloworld \
   --set "provisioning.deviceConnectionString=$connStr"
 ```
-    * 5. In a couple of minutes, you should see the workload modules defined in the edge deploymentment running as pods along with edgeagent and iotedged. Confirm this using:
+* 5. In a couple of minutes, you should see the workload modules defined in the edge deploymentment running as pods along with edgeagent and iotedged. Confirm this using:
 ```shell=
 kubectl get pods -n helloworld
 
