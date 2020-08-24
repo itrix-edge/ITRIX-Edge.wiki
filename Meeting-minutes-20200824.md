@@ -37,6 +37,11 @@ kubectl get pods -n helloworld
 ### TFServing Service status
 ![](https://i.imgur.com/ETVuu60.png)
 
+### Note Serving Service on Azure IoT Edge
+* Support pv storage or use config map to set volumes
+* Can use Service type Loadbalance and NodePort
+* Can't set k8s container args and running command
+
 ## IoT Edge Network unstable testing
 ![](https://i.imgur.com/Vm4CtKH.png)
 
