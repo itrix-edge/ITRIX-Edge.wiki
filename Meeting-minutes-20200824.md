@@ -45,6 +45,17 @@ kubectl get pods -n helloworld
 ## IoT Edge Network unstable testing
 ![](https://i.imgur.com/Vm4CtKH.png)
 
+## Scale staging environment deployment
+### Hardware selection
+* R10 Rack: Small (10 nodes, x64 hosts with BMC), up to 20 virtual nodes
+
+### Machine Provisioning
+1. Physical: MAAS (install OS on bare material)
+2. OS: Ansible-MAAS (configure KVM on top of OS, install VM OS on KVM)
+3. VM on KVM: Kubespray (install individual kubernetes clusters on VM)
+
+After provisioning, we should have 20 virtual nodes for the Azure IoT Edge experiment, each node runs a single-node kubernetes cluster.
+
 # Reference:
 [iotedge-k8s-doc](https://microsoft.github.io/iotedge-k8s-doc/examples/helloworld.html)
 
