@@ -37,6 +37,9 @@ kubectl get pods -n helloworld
 ### TFServing Service status
 ![](https://i.imgur.com/ETVuu60.png)
 
+## IoT Edge Network unstable testing
+![](https://i.imgur.com/Vm4CtKH.png)
+
 # Reference:
 [iotedge-k8s-doc](https://microsoft.github.io/iotedge-k8s-doc/examples/helloworld.html)
 
