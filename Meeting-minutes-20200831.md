@@ -18,3 +18,21 @@ Avoid creating containers on nodes where is disconnected.
 ### The node is disconnected when pod is running
 Because the ReplicaSet, the service will be continued by the normal state node.
 ![](https://i.imgur.com/rOWZnDn.png)
+
+## Open Application Model Survey
+### OAM kubernetes runtime install
+* Create namespace for OAM runtime controller
+```shell=
+kubectl create namespace oam-system
+```
+* Add helm repo
+```shell=
+helm repo add crossplane-master https://charts.crossplane.io/master/
+```
+* Install OAM Kubernetes Runtime
+You can directly install it without webhook by:
+```shell=
+helm install oam --namespace oam-system crossplane-master/oam-kubernetes-runtime --devel
+```
+![](https://i.imgur.com/b7fRhUH.png)
+
