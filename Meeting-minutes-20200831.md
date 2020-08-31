@@ -54,6 +54,7 @@ kubectl get components
 ![](https://i.imgur.com/uBX9NsR.png)
 
 * You should also check underlying deployment and service looking like below
+
 ![](https://i.imgur.com/DpU4FlI.png)
 
 # Reference
