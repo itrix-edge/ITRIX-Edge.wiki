@@ -36,3 +36,27 @@ helm install oam --namespace oam-system crossplane-master/oam-kubernetes-runtime
 ```
 ![](https://i.imgur.com/b7fRhUH.png)
 
+### OAM Examples
+* Get examples from OAM project.
+```shell=
+git clone git@github.com:crossplane/oam-kubernetes-runtime.git	
+cd ./oam-kubernetes-runtime
+```
+* Apply a sample application configuration
+```shell=
+kubectl apply -f examples/containerized-workload
+```
+* Verify that the application is running
+Check its components:
+```shell=
+kubectl get components
+```
+![](https://i.imgur.com/uBX9NsR.png)
+
+* You should also check underlying deployment and service looking like below
+![](https://i.imgur.com/DpU4FlI.png)
+
+# Reference
+[oam-kubernetes-runtime](https://github.com/crossplane/oam-kubernetes-runtime)
+[Crossplane](https://crossplane.io/docs/v0.12/getting-started/install-configure.html)
+
