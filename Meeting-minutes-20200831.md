@@ -57,6 +57,21 @@ kubectl get components
 
 ![](https://i.imgur.com/DpU4FlI.png)
 
+## Scale devices emulation
+
+**Resources**: 
+- Pool #1: Wistron R10 via MAAS, 10 Physical machines. 4 VMs per machine, total of 40 VMs (Ready)
+- Pool #2: Wistron R10 via HaaS, 7 Physical machines. (Not Ready)
+- Pool #3: Dell Power Edge via MAAS, 9 Physical machines, 9 VMs per machine, total of 72 VMs (Not Ready)
+
+**VM Spec**: 
+- Pool #1: 4 CPU Cores, 8GB RAM, 100GB Disk, controlled by MAAS
+- Pool #2: 4 CPU Cores, 8GB RAM, 100GB Disk, Manually create & control
+- Pool #3: 4 CPU Cores, 8GB RAM, 200GB Disk, controlled by MAAS
+
+After setup all machines, we expect a total of 140 VM nodes.
+
+
 # Reference
 * [oam-kubernetes-runtime](https://github.com/crossplane/oam-kubernetes-runtime)
 * [Crossplane](https://crossplane.io/docs/v0.12/getting-started/install-configure.html)
