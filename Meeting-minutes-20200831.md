@@ -57,6 +57,6 @@ kubectl get components
 ![](https://i.imgur.com/DpU4FlI.png)
 
 # Reference
-[oam-kubernetes-runtime](https://github.com/crossplane/oam-kubernetes-runtime)
-[Crossplane](https://crossplane.io/docs/v0.12/getting-started/install-configure.html)
+* [oam-kubernetes-runtime](https://github.com/crossplane/oam-kubernetes-runtime)
+* [Crossplane](https://crossplane.io/docs/v0.12/getting-started/install-configure.html)
 
