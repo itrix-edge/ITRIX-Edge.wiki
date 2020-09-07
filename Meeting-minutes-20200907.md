@@ -70,7 +70,16 @@ kubectl apply -f provider.yaml
 ![](https://i.imgur.com/pW0I36l.png)
 
 ### Install Crossplane on Azure Kubernetes
+![](https://i.imgur.com/ZuJlI8j.png)
 
+### Install Crossplane-CLI on Azure Kubernetes
+![](https://i.imgur.com/nZ27avQ.png)
 
+## IoT Edge Network unstable testing (Cluster network unstable)
+![](https://i.imgur.com/PngHDAV.png)
+
+# Reference
+* [oam-kubernetes-runtime](https://github.com/crossplane/oam-kubernetes-runtime)
+* [Crossplane](https://crossplane.io/docs/v0.12/getting-started/install-configure.html)
 
 
