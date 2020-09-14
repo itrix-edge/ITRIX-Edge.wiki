@@ -1,5 +1,6 @@
 # Weekly work report:
-## CrossPlane Use Cloud Storage
+## CrossPlane Use Cloud Resource
+Like Relational Database Service (RDS)
 CrossPlane
 ```yaml=
 ---
