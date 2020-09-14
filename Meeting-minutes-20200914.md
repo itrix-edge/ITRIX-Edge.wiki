@@ -1,7 +1,7 @@
 # Weekly work report:
 ## CrossPlane Use Cloud Resource
-Like Relational Database Service (RDS)
-CrossPlane
+Example Relational Database Service (RDS)
+* CrossPlane
 ```yaml=
 ---
 apiVersion: core.oam.dev/v1alpha2
@@ -34,7 +34,7 @@ spec:
     - spec.compositionSelector.matchLabels.provider
 ---
 ```
-OAM use Local Storage
+* OAM use Local Storage
 ```yaml=
 apiVersion: core.oam.dev/v1alpha2
 kind: Component
