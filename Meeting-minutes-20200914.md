@@ -97,6 +97,8 @@ spec:
       fieldPaths:
       - spec.containers[0].env[2].value 
 ```
+## CrossPlane Azure API
+![](https://i.imgur.com/DSpYZTZ.png)
 
 ## CrossPlane Install Status
 ### Install Crossplane on R530 Cluster
@@ -114,3 +116,6 @@ spec:
 ### Install Crossplane-CLI on GCP Kubernetes
 ![](https://i.imgur.com/LMZRysE.png)
 
+# Reference
+* [oam-kubernetes-runtime](https://github.com/crossplane/oam-kubernetes-runtime)
+* [Crossplane](https://crossplane.io/docs/v0.12/getting-started/install-configure.html)
