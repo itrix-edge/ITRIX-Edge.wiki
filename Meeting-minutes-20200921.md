@@ -98,7 +98,7 @@ spec:
 ![](https://i.imgur.com/vPgjrZL.png)
 
 ### Use OAM to model Knative Serving and Scaling
-* [Issues 534] (https://github.com/oam-dev/rudr/issues/534)
+* [Issues 534](https://github.com/oam-dev/rudr/issues/534)
 In context of serverless, OAM and Knative are complementary to each other:
 * Knative works on vertical dimension:
   * defines abstractions for serverless workload (serving, scaling etc) and map them to K8s resources
