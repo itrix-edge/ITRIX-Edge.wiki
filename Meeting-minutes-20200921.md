@@ -108,4 +108,3 @@ In context of serverless, OAM and Knative are complementary to each other:
 
 # Reference
 * [oam-kubernetes-runtime](https://github.com/crossplane/oam-kubernetes-runtime)
-* [Crossplane](https://crossplane.io/docs/v0.12/getting-started/install-configure.html)
