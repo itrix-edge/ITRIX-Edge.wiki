@@ -52,6 +52,35 @@ data:
       addresses:
       - 10.172.21.120-10.172.21.125
 ```
+### Install Knative
+#### Installing the Serving component
+The following commands install the Knative Serving component.
+
+* Install the Custom Resource Definitions (aka CRDs):
+```shell=
+$ kubectl apply --filename https://github.com/knative/serving/releases/download/v0.17.0/serving-crds.yaml
+```
+* Install the core components of Serving (see below for optional extensions):
+```shell=
+$ kubectl apply --filename https://github.com/knative/serving/releases/download/v0.17.0/serving-core.yaml
+```
+
+#### Install Istio
+Download Istio
+```shell=
+$ curl -L https://istio.io/downloadIstio | ISTIO_VERSION=1.6.8 TARGET_ARCH=x86_64 sh -
+```
+Install by istioctl
+```shell=
+$ cd istio-1.6.8/bin/
+$ ./istioctl install --set profile=demo
+$  kubectl apply --filename https://github.com/knative/net-istio/releases/download/v0.17.0/release.yaml
+```
+Install magic DNS
+```shell=
+$ kubectl apply --filename https://github.com/knative/serving/releases/download/v0.17.0/serving-default-domain.yaml
+```
+
 ###  Demo Knative on On-Premise Kubernetes Cluster
 * Demo service
 ![](https://i.imgur.com/gX8EwFE.png)
