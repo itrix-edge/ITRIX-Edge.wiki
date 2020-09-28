@@ -52,6 +52,17 @@ data:
       addresses:
       - 10.172.21.120-10.172.21.125
 ```
+###  Demo Knative on On-Premise Kubernetes Cluster
+* Demo service
+![](https://i.imgur.com/gX8EwFE.png)
+* Service domain change to xip.ip
+![](https://i.imgur.com/Vhe8Khx.png)
+
+### Knative component
+* Serving component
+* Eventing component
+* Building component (deprecated) --->  [Tekton Pipelines](https://github.com/tektoncd/pipeline)
+![](https://i.imgur.com/dIxSxkk.png)
 
 # Reference
 * [oam-kubernetes-runtime](https://github.com/crossplane/oam-kubernetes-runtime)
