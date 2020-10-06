@@ -25,7 +25,9 @@ $ kubectl get pods --namespace tekton-pipelines --watch
 ![](https://i.imgur.com/9W3DAd4.png)
 
 ## Network Latency Environment Simulation
+### Multiple Kubernetes Cluster
 ![](https://i.imgur.com/89TOwKN.png)
+### Single Kubernetes Cluster
 ![](https://i.imgur.com/wZYqgCq.png)
 
 # Reference
