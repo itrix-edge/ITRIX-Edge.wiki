@@ -135,6 +135,7 @@ spec:
       resourceRef:
         name: skaffold-image-leeroy-web
 ```
+![](https://i.imgur.com/OOPOqOr.png)
 
 # Reference
 * [knative](https://knative.dev/docs/)
