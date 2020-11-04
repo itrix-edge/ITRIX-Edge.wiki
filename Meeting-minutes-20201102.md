@@ -129,8 +129,27 @@ provisioner: k8s.io/minikube-hostpath
 parameters:
   type: pd-ssd
 ```
-![](https://i.imgur.com/Dg6Zg0F.png)
-![](https://i.imgur.com/LV1lRAW.png)
+* Get cassandra statefulest
+```shell=
+[root@k8s-master1 cassandra]# kubectl get statefulset cassandra
+NAME        READY   AGE
+cassandra   0/3     10s
+```
+* Get the Pods to see the ordered creation status
+```shell=
+[root@k8s-master1 cassandra]# kubectl get pods -l="app=cassandra"
+NAME          READY   STATUS              RESTARTS   AGE
+cassandra-0   0/1     ContainerCreating   0          82s
+```
+* Describe cassandra pod 
+```shell=
+[root@k8s-master1 cassandra]# kubectl describe pod cassandra-0
+Events:
+  Type     Reason       Age   From                  Message
+  ----     ------       ----  ----                  -------
+  Normal   Scheduled    2m5s  default-scheduler     Successfully assigned default/cassandra-0 to k8s-master3
+  Warning  FailedMount  2s    kubelet, k8s-master3  Unable to mount volumes for pod "cassandra-0_default(eb21e368-1ac3-42ee-a602-aa528e91f431)": timeout expired waiting for volumes to attach or mount for pod "default"/"cassandra-0". list of unmounted volumes=[cassandra-data]. list of unattached volumes=[cassandra-data default-token-9vf45]
+```
 
 ### K8S volumeClaimTemplates vs Persistent Volume Claim
 * Persistent Volume Claim: Sometimes, we need the configuration to persist so that when the pod restarts the same configuration can be applied. We typically request a Persistent Volume Claim (PVC) through the storage provider to create the Persistent Volume (PV), and we can mount it to the pod container.
