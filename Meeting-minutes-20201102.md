@@ -6,6 +6,7 @@
 * 資料最終一致性 (eventual consistency)。
 * 無資料概要限制 (schemaless)。
 Cassandra 支援不同等級的讀取一致性，應用需要在「一致性 (consistency)」與「可用性 (availability)」之間按照需求決定。
+
 Example: 選擇consistency的程度，例如確保2個data node的資料都被更新了才return 成功或是全部都更新了才回傳成功。
 ![](https://i.imgur.com/GWZggEy.png)
 ### Deploying Cassandra with a StatefulSet
