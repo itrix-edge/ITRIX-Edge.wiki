@@ -1,6 +1,7 @@
 # Weekly work report:
 ## Data Consistency
 ###  Apache Cassandra
+Cassandra是一個分佈式的NoSQL數據庫，它最大的特點就是完全去中心化，不像MySQL、MongoDB主從備份的模式，也不像HBase、HDFS有不同類型的節點。整個Cassandra集羣就是一個由P2P協議組織起來的網絡，消除了所有的單點故障。
 * 跨資料中心的支持。
 * 對稱式點對點設計。
 * 資料最終一致性 (eventual consistency)。
