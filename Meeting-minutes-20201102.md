@@ -129,5 +129,12 @@ provisioner: k8s.io/minikube-hostpath
 parameters:
   type: pd-ssd
 ```
+![](https://i.imgur.com/Dg6Zg0F.png)
+![](https://i.imgur.com/LV1lRAW.png)
+
+### K8S volumeClaimTemplates vs Persistent Volume Claim
+* Persistent Volume Claim: Sometimes, we need the configuration to persist so that when the pod restarts the same configuration can be applied. We typically request a Persistent Volume Claim (PVC) through the storage provider to create the Persistent Volume (PV), and we can mount it to the pod container.
+* volumeClaimTemplates: To allow the application to be able to scale horizontally, we have to change the type of workload from Deployment to StatefulSet to make the stateful app work. Specifically to the volume part, StatefulSet provides a key named as volumeClaimTemplates . With that, you can request the PVC from the storage class dynamically.
+
 # Reference
 * [cassandra](https://kubernetes.io/docs/tutorials/stateful-application/cassandra/)
