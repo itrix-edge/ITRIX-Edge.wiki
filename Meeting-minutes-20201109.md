@@ -223,3 +223,19 @@ UN  10.128.0.3  75.34 KiB  256          100.0%            eb781fec-68de-4851-b8d
 UN  10.128.0.4  92 KiB     256          100.0%            c08ed4cd-2471-4051-b99c-e77254a4195e  b
 ```
 ![](https://i.imgur.com/swRq4YD.png)
+
+### Mutiple Cassandra Cluster Operation
+#### CassKop - Cassandra Kubernetes operator
+CassKop, the Cassandra Kubernetes operator makes it easy to run Apache Cassandra on Kubernetes. Apache Cassandra is a popular, free, open-source, distributed wide column store, NoSQL database management system. The operator allows to easily create and manage racks and data centers aware Cassandra clusters.
+![](https://i.imgur.com/AYx7NeE.png)
+
+#### DataStax brings Apache Cassandra as a service to Google Cloud
+DataStax is a hybrid database-as-a-service built on Apache Cassandra™. Over 450 data-driven enterprises use DataStax to grow their business with data.
+
+Example: DataStax Astra Cassandra as a Service topology deployed on Google Cloud, using OSS Kubernetes Operator to deploy Apache Cassandra across three Google Cloud zones.
+![](https://i.imgur.com/K2MgTII.png)
+
+# Reference
+* [cassandra](https://kubernetes.io/docs/tutorials/stateful-application/cassandra/)
+* [DataStax](https://www.datastax.com/)
+* [CassKop](https://github.com/Orange-OpenSource/casskop)
