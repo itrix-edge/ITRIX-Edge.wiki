@@ -30,3 +30,4 @@ Welcome to the ITRIX-Edge wiki!
 #### [Meeting-minutes-20201019](https://github.com/itrix-edge/ITRIX-Edge/wiki/Meeting-minutes-20201019)
 #### [Meeting-minutes-20201026](https://github.com/itrix-edge/ITRIX-Edge/wiki/Meeting-minutes-20201026)
 #### [Meeting-minutes-20201102](https://github.com/itrix-edge/ITRIX-Edge/wiki/Meeting-minutes-20201102)
+#### [Meeting-minutes-20201109](https://github.com/itrix-edge/ITRIX-Edge/wiki/Meeting-minutes-20201109)
