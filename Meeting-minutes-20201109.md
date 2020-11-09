@@ -146,6 +146,8 @@ UN  172.17.0.3  163.01 KiB  32           78.2%             14ad8dfd-07bd-4d63-a6
 UN  172.17.0.5  138.35 KiB  32           67.2%             f177144a-3d78-4329-8d6f-dfaa8834bfe3  Rack1-K8Demo
 UN  172.17.0.4  218.46 KiB  32           54.6%             40051f7d-b4e4-4df3-909a-f7f3368d39bb  Rack1-K8Demo
 ```
+![](https://i.imgur.com/4DuKBVy.png)
+
 ###  Apache Cassandra on GCP
 1. Check out this repository or save and upack a ZIP file of this repository.
 ```shell=
@@ -220,3 +222,4 @@ UN  10.128.0.2  75.32 KiB  256          100.0%            9cbd272e-d353-4d88-b15
 UN  10.128.0.3  75.34 KiB  256          100.0%            eb781fec-68de-4851-b8da-e967a18725c9  b
 UN  10.128.0.4  92 KiB     256          100.0%            c08ed4cd-2471-4051-b99c-e77254a4195e  b
 ```
+![](https://i.imgur.com/swRq4YD.png)
