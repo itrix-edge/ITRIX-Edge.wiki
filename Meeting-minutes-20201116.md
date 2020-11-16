@@ -37,15 +37,17 @@ $ kubectl exec -it "${APP_INSTANCE_NAME}-dse-server-0" --namespace "${NAMESPACE}
 ```
 Sample output for a 3-node DSE cluster as shown below:
 ```shell=
-Datacenter: Cassandra
-=====================
+Datacenter: DC1
+===============
 Status=Up/Down
 |/ State=Normal/Leaving/Joining/Moving
---  Address     Load       Tokens       Owns    Host ID                               Rack
-UN  10.16.2.16  924.34 KiB  256          ?       29a8e88d-4dc4-4981-bee6-186c399a2a9d  rack1
-UN  10.16.1.35  896.32 KiB  256          ?       f7ac0e87-7cd5-475b-a0a9-e9a0e73e2174  rack1
-UN  10.16.0.37  935.8 KiB  256          ?       1c818e6c-c8fd-4f4e-a412-7aff5da18978  rack1
+--  Address    Load       Tokens       Owns    Host ID                               Rack
+UN  10.76.0.6  78.6 MiB   256          ?       ecdfee05-2cca-4483-8899-e95a5d974437  RAC1
+UN  10.76.2.7  77.33 MiB  256          ?       4faae502-4666-4e8e-ae48-ae0728239db5  RAC1
+UN  10.76.1.3  75.77 MiB  256          ?       cabc9e2a-60df-45ce-86cd-87161fa6adaa  RAC1
 ```
+![](https://i.imgur.com/6UFClaA.png)
+
 ### Accessing DataStax Enterprise cloud database via cqlsh
 You can run the following commands to access your DataStax Enterprise server via cqlsh as follows:
 ```shell=
@@ -70,6 +72,7 @@ echo -n `(kubectl get \
   -o jsonpath='{.data.password}')` \
   | base64 --decode | awk '{ print $1; }'
 ```
+![](https://i.imgur.com/NhGSpf8.png)
 
 # Reference
 * [cassandra](https://kubernetes.io/docs/tutorials/stateful-application/cassandra/)
