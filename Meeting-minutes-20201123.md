@@ -1,7 +1,8 @@
 # Weekly work report:
 ## Data Consistency
 ###  Apache Cassandra on GCP
-####　Single DC Setup
+#### Single DC Setup
+
 ![](https://i.imgur.com/8ykrTKZ.png)
 1. Check out this repository or save and upack a ZIP file of this repository.
 ```shell=
