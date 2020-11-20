@@ -1,10 +1,10 @@
 Welcome to the ITRIX-Edge wiki!
 ### Weekly meeting :
-[Meeting-minutes-20200330](https://github.com/itrix-edge/ITRIX-Edge/wiki/Meeting-minutes-20200330)
-[Meeting-minutes-20200406](https://github.com/itrix-edge/ITRIX-Edge/wiki/Meeting-minutes-20200406)
-[Meeting-minutes-20200413](https://github.com/itrix-edge/ITRIX-Edge/wiki/Meeting-minutes-20200413)
-[Meeting-minutes-20200420](https://github.com/itrix-edge/ITRIX-Edge/wiki/Meeting-minutes-20200420)
-[Meeting-minutes-20200427](https://github.com/itrix-edge/ITRIX-Edge/wiki/Meeting-minutes-20200427)
+#### [Meeting-minutes-20200330](https://github.com/itrix-edge/ITRIX-Edge/wiki/Meeting-minutes-20200330)
+#### [Meeting-minutes-20200406](https://github.com/itrix-edge/ITRIX-Edge/wiki/Meeting-minutes-20200406)
+#### [Meeting-minutes-20200413](https://github.com/itrix-edge/ITRIX-Edge/wiki/Meeting-minutes-20200413)
+#### [Meeting-minutes-20200420](https://github.com/itrix-edge/ITRIX-Edge/wiki/Meeting-minutes-20200420)
+#### [Meeting-minutes-20200427](https://github.com/itrix-edge/ITRIX-Edge/wiki/Meeting-minutes-20200427)
 #### [Meeting-minutes-20200504](https://github.com/itrix-edge/ITRIX-Edge/wiki/Meeting-minutes-20200504)
 #### [Meeting-minutes-20200511](https://github.com/itrix-edge/ITRIX-Edge/wiki/Meeting-minutes-20200511)
 #### [Meeting-minutes-20200518](https://github.com/itrix-edge/ITRIX-Edge/wiki/Meeting-minutes-20200518)
@@ -32,3 +32,4 @@ Welcome to the ITRIX-Edge wiki!
 #### [Meeting-minutes-20201102](https://github.com/itrix-edge/ITRIX-Edge/wiki/Meeting-minutes-20201102)
 #### [Meeting-minutes-20201109](https://github.com/itrix-edge/ITRIX-Edge/wiki/Meeting-minutes-20201109)
 #### [Meeting-minutes-20201116](https://github.com/itrix-edge/ITRIX-Edge/wiki/Meeting-minutes-20201116)
+#### [Meeting-minutes-20201123](https://github.com/itrix-edge/ITRIX-Edge/wiki/Meeting-minutes-20201123)
