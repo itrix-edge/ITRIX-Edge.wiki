@@ -84,17 +84,16 @@ UN  10.128.0.4  92 KiB     256          100.0%            c08ed4cd-2471-4051-b99
 This cluster setup helps in achieving high availability in case of zonal failure. We have restricted one DC to single zone so Cassandra can still cater the client requests with the other dc hosted in a different zone. To set up a multi-dc Cassandra cluster use the following configuration.
 1. The GKE cluster is setup here with 6 nodes from which 3 are from us-central1-a zone and other nodes are from us-central-1b zone.
 2. Follow the steps mentioned in the following link from DataStax:
-   * The first kubectl command references YAML that applies the Cass Operator manifest's definitions to the connected Kubernetes cluster. In this example, the definitions are for a Kubernetes v1.16 cluster.
-
+3. The first kubectl command references YAML that applies the Cass Operator manifest's definitions to the connected Kubernetes cluster. In this example, the definitions are for a Kubernetes v1.16 cluster.
 ```shell=
 kubectl create -f https://raw.githubusercontent.com/datastax/cass-operator/v1.4.1/docs/user/cass-operator-manifests-v1.16.yaml
 ```    
-    * The next kubectl command applies YAML that defines the storage settings to use for Cassandra nodes in a cluster. Example: SSD as storage type. In this case, it's for a GKE cluster. Kubernetes uses the StorageClass resource as an abstraction layer between pods needing persistent storage and the physical storage resources that a specific Kubernetes cluster can provide. 
+4. The next kubectl command applies YAML that defines the storage settings to use for Cassandra nodes in a cluster. Example: SSD as storage type. In this case, it's for a GKE cluster. Kubernetes uses the StorageClass resource as an abstraction layer between pods needing persistent storage and the physical storage resources that a specific Kubernetes cluster can provide. 
 
 ```shell=
 kubectl create -f https://raw.githubusercontent.com/datastax/cass-operator/v1.4.1/operator/k8s-flavors/gke/storage.yaml
 ```
-    * Finally, the third kubectl command applies YAML that defines a CassandraDatacenter with the open-source Apache Cassandra 3.11.7 image, with three nodes on one rack, in the Kubernetes cluster.
+5. Finally, the third kubectl command applies YAML that defines a CassandraDatacenter with the open-source Apache Cassandra 3.11.7 image, with three nodes on one rack, in the Kubernetes cluster.
 
 Configuration for dc1:
 * Zone: us-central1-a
@@ -106,12 +105,12 @@ Configuration for dc2:
 
 ![](https://i.imgur.com/jAwO4rX.png)
 
-3. When the resources are created and visible in the Kubernetes cluster, the nodetool status can be run as shown below to verify the Cassandra DB status.
+6. When the resources are created and visible in the Kubernetes cluster, the nodetool status can be run as shown below to verify the Cassandra DB status.
 
 ![](https://i.imgur.com/l5fsbiz.png)
 
-4. It can be observed that all nodes of dc1 ring are from us-central1-a zone and nodes of dc2 ring are from us-central1-b zone.
-5. Here is the complete snapshot of the GKE hosts, pods and nodetool status.
+7. It can be observed that all nodes of dc1 ring are from us-central1-a zone and nodes of dc2 ring are from us-central1-b zone.
+8. Here is the complete snapshot of the GKE hosts, pods and nodetool status.
 
 # Reference
 * [cassandra](https://kubernetes.io/docs/tutorials/stateful-application/cassandra/)
