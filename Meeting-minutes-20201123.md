@@ -93,16 +93,17 @@ kubectl create -f https://raw.githubusercontent.com/datastax/cass-operator/v1.4.
 ```
     * 3. Finally, the third kubectl command applies YAML that defines a CassandraDatacenter with the open-source Apache Cassandra 3.11.7 image, with three nodes on one rack, in the Kubernetes cluster.
 Configuration for dc1:
-Zone: us-central1-a
+* Zone: us-central1-a
 
 ![](https://i.imgur.com/zb3rIqF.png)
 
 Configuration for dc2:
-Zone: us-central1-b
+* Zone: us-central1-b
 
 ![](https://i.imgur.com/jAwO4rX.png)
 
 3. When the resources are created and visible in the Kubernetes cluster, the nodetool status can be run as shown below to verify the Cassandra DB status.
+
 ![](https://i.imgur.com/l5fsbiz.png)
 
 4. It can be observed that all nodes of dc1 ring are from us-central1-a zone and nodes of dc2 ring are from us-central1-b zone.
