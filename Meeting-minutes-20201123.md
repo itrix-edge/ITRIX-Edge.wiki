@@ -114,6 +114,15 @@ Configuration for dc2:
 
 ![](https://i.imgur.com/4LgarDF.png)
 
+9. Login to dc1 <cqlsh> shell. Alter the following key spaces.
+```shell=
+alter keyspace system_auth with replication= {'class' : 'NetworkTopologyStrategy','dc1' : 3,'dc2' : 3};
+alter keyspace dse_security with replication= {'class' : 'NetworkTopologyStrategy','dc1' : 3,'dc2' : 3};
+```
+Login to each pod (in both dc1 and dc2) and run the following commands.
+* nodetool flush
+* nodetool repair
+
 #### Submit DDL and DML commands to the connected Cassandra database
 With the connection to Cassandra's cqlsh established inside the Kubernetes cluster, we can submit DDL and DML commands.
 Example: 
