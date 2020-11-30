@@ -68,7 +68,7 @@ cqlsh:tutorialspoint> SELECT * FROM emp;
 cqlsh:tutorialspoint> exit
 ```
 
-#### Wrong Use Cases For Cassandra
+### Wrong Use Cases For Cassandra
 If you have a database where you depend on any of the following things– Cassandra is wrong for your use case. Please don’t even consider Cassandra. You will be unhappy.
 * Tables have multiple access paths. Example: lots of secondary indexes.
 * The application depends on identifying rows with sequential values. MySQL autoincrement or Oracle sequences.
@@ -79,7 +79,7 @@ If you have a database where you depend on any of the following things– Cassan
 * Updates: Cassandra is very good at writes, okay with reads. Updates and deletes are implemented as special cases of writes and that has consequences that are not immediately obvious.
 * Transactions: CQL has no begin/commit transaction syntax. If you think you need it then Cassandra is a poor choice for you. Don’t try to simulate it. The results won’t be pretty.
 
-#### When You Should Think About Using Cassandra
+### When You Should Think About Using Cassandra
 Every database server ever designed was built to meet specific design criteria. Those design criteria define the use cases where the database will fit well and the use cases where it will not.
 
 Cassandra’s design criteria are the following:
