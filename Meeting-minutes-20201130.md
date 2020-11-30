@@ -66,6 +66,7 @@ cqlsh:tutorialspoint> SELECT * FROM emp;
 
 (3 rows)
 cqlsh:tutorialspoint> exit
+```
 
 #### Wrong Use Cases For Cassandra
 If you have a database where you depend on any of the following things– Cassandra is wrong for your use case. Please don’t even consider Cassandra. You will be unhappy.
