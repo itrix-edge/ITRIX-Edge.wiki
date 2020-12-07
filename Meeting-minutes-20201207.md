@@ -70,6 +70,8 @@ SELECT * FROM cycling.table_2;
 ```
 ![](https://i.imgur.com/GHvy3qU.png)
 
+#### Cassandra storage architecture
+![](https://i.imgur.com/lJ7A3Jh.png)
 
 # Reference
 * [cassandra](https://kubernetes.io/docs/tutorials/stateful-application/cassandra/)
