@@ -68,6 +68,8 @@ INSERT INTO cycling.table_2 (id, firstname, lastname, age, affiliation, country,
 Run a query. Example:
 SELECT * FROM cycling.table_2;
 ```
+![](https://i.imgur.com/GHvy3qU.png)
+
 
 # Reference
 * [cassandra](https://kubernetes.io/docs/tutorials/stateful-application/cassandra/)
