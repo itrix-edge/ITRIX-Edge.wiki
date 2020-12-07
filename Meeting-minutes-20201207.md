@@ -28,6 +28,8 @@ INSERT INTO cycling.table_1 (id, firstname, lastname, age, affiliation, country,
 Run a query. Example:
 SELECT * FROM cycling.table_1;
 ```
+![](https://i.imgur.com/bs3zMmR.png)
+
 * on node 2 create table_2
 ```shell=
 CREATE KEYSPACE IF NOT EXISTS cycling WITH replication = { 'class' : 'NetworkTopologyStrategy', 'dc1' : '6' };
@@ -54,6 +56,8 @@ INSERT INTO cycling.table_2 (id, firstname, lastname, age, affiliation, country,
 Run a query. Example:
 SELECT * FROM cycling.table_2;
 ```
+![](https://i.imgur.com/MtLtQ8U.png)
+
 * On node 1 insert data to table_2
 ```shell=
 INSERT INTO cycling.table_2 (id, firstname, lastname, age, affiliation, country, registration) VALUES (17, 'Alice', 'McCaffrey', 26, 'Pennan Power', 'GBR', '2020-02-12'); 
