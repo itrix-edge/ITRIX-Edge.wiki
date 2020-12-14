@@ -1,6 +1,7 @@
 # Weekly work report:
 ## Data Consistency
 ###  Apache Cassandra on GCP
+![](https://i.imgur.com/8ykrTKZ.png)
 #### Cassandra database table insert confirm
 * On node 1 create table_1
 ```shell=
