@@ -7,6 +7,7 @@
 | 缺點: 需要部分硬體成本，並且需要實體空間存放機器以及需要花費時間建置    | 缺點: 雲端託管及資料庫儲存空間有用量成本，若未掌控好用量成本負擔較大，資安問題須控管     | 缺點: 雲端資料庫成本需要掌控，若未掌控好用量成本負擔較大，資安問題須控管    |
 
 ### Apache Cassandra on premise cloud with local pv & pvc
+![](https://i.imgur.com/t14JQBk.png)
 #### Manual PV
 ```shell=
 $ kubectl create -f manual-pv.yaml
