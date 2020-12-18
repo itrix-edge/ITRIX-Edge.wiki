@@ -163,7 +163,7 @@ spec:
 ### Apache Cassandra on premise cloud with OpenEBS
 
 ### Apache Cassandra on Azure cloud
-
+![](https://i.imgur.com/zMtmTPt.png)
 
 # Reference
 * [cassandra](https://kubernetes.io/docs/tutorials/stateful-application/cassandra/)
