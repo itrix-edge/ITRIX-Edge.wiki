@@ -196,7 +196,10 @@ UN  172.xxx.xxx.xxx  103.25 KiB  256          68.7%             633ae787-3080-40
 UN  172.xxx.xxx.xxx  108.62 KiB  256          63.5%             e95fc385-826e-47f5-a46b-f375532607a3  Rack1
 UN  172.xxx.xxx.xxx  177.38 KiB  256          67.8%             66bd8253-3c58-4be4-83ad-3e1c3b334dfd  Rack1
 ```
-
+### Apache Cassandra Local PV 優缺點
+| 優點  | 缺點 |
+|------|------|
+| 不須透過其他軟體即可進行PV管理，可自行調配PV啟動位置，單一節點即可完成佈署。 | PV無法動態產生，需自行以手動方式先行建立，PV Date會產生在Pod所在節點(如Pod在node1即PV Data會在node1)，如果要新增Data Node需要額外進行處理 |
 # Reference
 * [cassandra](https://kubernetes.io/docs/tutorials/stateful-application/cassandra/)
 * [DataStax](https://www.datastax.com/)
