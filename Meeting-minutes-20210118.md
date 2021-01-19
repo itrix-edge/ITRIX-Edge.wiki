@@ -7,6 +7,7 @@ Four subsystems make up JupyterHub:
 * multiple single-user Jupyter notebook servers (Python/IPython/tornado) that are monitored by Spawners
 * an authentication class that manages how users can access the system
 ![](https://i.imgur.com/UDQtPrX.png)
+
 JupyterHub performs the following functions:
 * The Hub launches a proxy
 * The proxy forwards all requests to the Hub by default
