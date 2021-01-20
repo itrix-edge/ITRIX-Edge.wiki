@@ -20,7 +20,9 @@ JupyterHub performs the following functions:
 * Google Colab：Google 文件版的 Jupyter Notebook，可以即時互動、協作，缺點是沒有終端機介面、沒有文字編輯器介面、不能將資料與筆記本一起共享；
 * BinderHub：奠基於 repo2docker 技術的 JupyterHub，可以開啟終端機、使用文字編輯器以及共享資料集；缺點是無持續性（Non-persistent）以及閒置斷線時間過短（10 分鐘），不過這算是無可厚非的，畢竟 BinderHub 並不需要使用者註冊登入且沒有收費；
 * JupyterHub：多人版本的 Jupyter 伺服器，可以開啟終端機、使用文字編輯器、共享資料集、有持續性（Persistent）以及閒置斷線時間可以由管理員設定。
+
 ![](https://i.imgur.com/RDEidLf.png)
+
 * Login Jupyter Hub
 ![](https://i.imgur.com/fhkeSbe.png)
 * Login Success
